@@ -1,0 +1,29 @@
+# Terraform working directory
+.terraform/
+
+# State: holds data source values such as the caller's OAuth access token
+*.tfstate
+*.tfstate.*
+
+# Saved plans and crash logs
+*.tfplan
+tfplan*
+*.out
+crash.log
+crash.*.log
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Infracost local output and module cache
+infracost*.json
+.infracost/
+
+# Credentials: cluster access, Terraform CLI config (may hold API tokens), local env
+kubeconfig*
+.terraformrc
+terraform.rc
+.env
